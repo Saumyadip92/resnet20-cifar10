@@ -1,0 +1,5 @@
+ResNet-20 CIFAR-10 Reproduction
+Date: 2026-05-21
+Best test accuracy: 92.55%
+Paper result:       92.50%
+Total epochs:       200
